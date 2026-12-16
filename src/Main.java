@@ -2,6 +2,9 @@ public class Main {
     public static void main(String[] args) {
         System.out.println("Seungjin Kang");
         System.out.println("imthekingsky");
+        System.out.println("ekdbs");
+        System.out.println("kysk25");
+        System.out.println("seungjin Kang2");
 
     }
 }
