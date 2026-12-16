@@ -6,7 +6,10 @@ public class Main {
         System.out.println("kysk25");
         System.out.println("seungjin Kang2");
         System.out.println("bachoo");
+        System.out.println("imthekingsky2");
+
         System.out.println("Kangys");
+        System.out.println("jinmo");
         System.out.println("sktmforl1203");
     }
 }
