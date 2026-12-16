@@ -4,9 +4,9 @@ public class Main {
         System.out.println("imthekingsky");
         System.out.println("ekdbs");
         System.out.println("kysk25");
-        System.out.println("jinmo");
         System.out.println("seungjin Kang2");
         System.out.println("bachoo");
         System.out.println("Kangys");
+        System.out.println("jinmo");
     }
 }
