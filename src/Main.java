@@ -7,5 +7,6 @@ public class Main {
         System.out.println("seungjin Kang2");
         System.out.println("bachoo");
 
+        System.out.println("Kangys");
     }
 }
